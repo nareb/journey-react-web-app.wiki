@@ -1,0 +1,2 @@
+[Welcome to the journey-react-web-app wiki!
+](https://lucid.app/lucidchart/ee97a7f4-5428-49ce-9394-ae95aaf65ce9/edit?viewport_loc=-245%2C-7775%2C2447%2C1275%2C0_0&invitationId=inv_d01f5583-fc59-4eeb-bec3-17ff1e509230)
